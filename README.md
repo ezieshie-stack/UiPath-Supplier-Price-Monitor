@@ -4,9 +4,14 @@ I mapped a procurement team's daily supplier check and automated it in UiPath. T
 page, reads the price and stock status, logs every check, flags price moves of 5% or more and stock changes, and emails
 the procurement manager when something needs review.
 
-![As-is process map: the manual daily supplier check across the analyst, the web browser and Excel](docs/process_map_as_is.png)
+![The bot opening each supplier's product page in Chrome and writing the results to the Log Sheet (3x speed)](docs/bot_run.gif)
+
+*A recorded run on 15 Dec 2026, at 3x speed: the bot opens each supplier page, reads price and stock, and writes the
+Log Sheet. Nothing had changed since the previous run, so this run raised no alert. Full-speed video:
+[docs/bot_run.mp4](docs/bot_run.mp4).*
 
 **Process Design Document:** [docs/Process_Design_Document.pdf](docs/Process_Design_Document.pdf)
+**Process map (as-is):** [docs/process_map_as_is.png](docs/process_map_as_is.png)
 
 | Manual check (as-is estimate) | Bot run (6 suppliers, measured 15 Dec 2026) | Alert rule |
 |---|---|---|
